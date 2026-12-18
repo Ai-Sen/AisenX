@@ -4,6 +4,18 @@ AisenX 是一个面向 Windows 的桌面自动化工具：用脚本驱动键盘�
 
 > **公开范围**：本快照不包含网站、后台、支付接入、账号系统、模型权重、脚本样例、客户数据或历史提交。公开版本没有内置服务器地址和凭证，也不会自动联网更新或上报反馈。
 
+## 文档导航
+
+- [功能概览](docs/features.md) — 核心功能与使用场景
+- [脚本编写指南](docs/script-guide.md) — JSON 结构、字段、变量与完整示例
+- [动作速查](docs/actions.md) — 键鼠、变量、视觉、流程控制等动作与参数
+- [自动化功能](docs/automation.md) — 自动捕捉、自动清盒等流程与参数
+- [模型训练教程](docs/model-training.md) — 截图、标注、训练与导出
+- [跑图协助配置](docs/assist.md) — Launch/Throw/Mount/Recall 参数
+- [常见问题](docs/faq.md) — 故障排查与使用技巧
+
+> `docs/` 下的详细文档整理自原项目说明，已去除私有地址和本机路径示例；其中的默认值、动作列表和旧界面说明可能与当前源码有差异，**以 `src/` 源码与实际界面为准**。提示中的 NapCat 服务地址需由使用者自行填写。
+
 ## 仓库内容
 
 | 路径 | 内容 |
@@ -15,7 +27,7 @@ AisenX 是一个面向 Windows 的桌面自动化工具：用脚本驱动键盘�
 | `LICENSE`、`NOTICE` | AisenX 自有代码的项目许可证及版权通知（PolyForm Noncommercial 1.0.0） |
 | `LICENSES/`、`THIRD_PARTY_NOTICES.md` | 第三方许可证原文及软件/固件许可说明；**不是项目自身许可证** |
 | `CMakeLists.txt` 等 | 桌面端构建脚本、资源文件和版本信息 |
-| `NOTICE` | AisenX 的 Required Notice 版权声明（随分发保留） |
+| `docs/` | 详细文档：功能概览、脚本编写、动作速查、自动化、模型训练、跑图协助与 FAQ |
 
 ## 桌面端构建（Windows / MinGW-w64）
 
