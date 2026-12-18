@@ -1,0 +1,56 @@
+// Windows resource file for Qt build
+#include <winresrc.h>
+
+// Application icon
+1 ICON "icon.ico"
+
+// UAC Manifest
+1 24 "AisenX.exe.manifest"
+
+// InputBox Dialog (used by varInput script action)
+INPUTBOX DIALOGEX 0, 0, 260, 90
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Input"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "", 1001, 7, 7, 246, 15
+    EDITTEXT        1002, 7, 25, 246, 14, ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK", IDOK, 145, 50, 50, 14
+    PUSHBUTTON      "Cancel", IDCANCEL, 203, 50, 50, 14
+END
+
+// Version info
+#define VER_FILEVERSION             2,3,4,0
+#define VER_FILEVERSION_STR         "2.3.4.0\0"
+#define VER_PRODUCTVERSION          2,3,4,0
+#define VER_PRODUCTVERSION_STR      "2.3.4\0"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION    VER_FILEVERSION
+PRODUCTVERSION VER_PRODUCTVERSION
+FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+FILEFLAGS      0x0L
+FILEOS         VOS_NT_WINDOWS32
+FILETYPE       VFT_APP
+FILESUBTYPE    VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName",      "AisenX Tools\0"
+            VALUE "FileDescription",  "AisenX Smart Key and Macro Manager\0"
+            VALUE "FileVersion",      VER_FILEVERSION_STR
+            VALUE "InternalName",     "AisenX\0"
+            VALUE "LegalCopyright",   "Copyright (C) 2024-2026 AisenX Tools. All rights reserved.\0"
+            VALUE "OriginalFilename", "AisenX.exe\0"
+            VALUE "ProductName",      "AisenX Tools\0"
+            VALUE "ProductVersion",   VER_PRODUCTVERSION_STR
+            VALUE "Comments",         "AisenX desktop application\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

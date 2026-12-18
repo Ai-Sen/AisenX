@@ -1,0 +1,11 @@
+AisenX
+
+Required Notice: Copyright (c) 2024-2026 AisenX Tools.
+
+The AisenX-authored source code in this repository (including src/, tools/,
+and the top-level project build/configuration files) is licensed under the
+PolyForm Noncommercial License 1.0.0. See the LICENSE file.
+
+Third-party components, bundled libraries, and firmware vendor components
+remain under their own copyright notices and licenses. They are not relicensed
+by the AisenX project. See THIRD_PARTY_NOTICES.md and LICENSES/.

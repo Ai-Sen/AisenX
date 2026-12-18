@@ -1,0 +1,50 @@
+# Build trees
+/build/
+/out/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.axf
+*.hex
+*.bin
+
+# Local SDKs and generated Qt files
+/QT/
+/opencv_install/
+/onnxruntime/
+/mingw64/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*_autogen/
+
+# Local config/runtime output
+/config.ini
+/debug.log
+*.log
+/_update.ps1
+/output/
+/auto/
+/scripts/
+*.tmp
+*.bak
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite
+*.db
+
+# IDE and local state
+.vscode/
+.idea/
+*.uvguix.*
+*.uvoptx
+.env
+.env.*
+.ftp_cache.json
+*.pyc
+__pycache__/

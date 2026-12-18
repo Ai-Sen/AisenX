@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/qt">
+        <file alias="theme.qss">src/qt/theme.qss</file>
+    </qresource>
+    <qresource prefix="/">
+        <file alias="icon_enabled.ico">icon.ico</file>
+        <file alias="icon_disabled.ico">icon2.ico</file>
+    </qresource>
+</RCC>
